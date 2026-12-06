@@ -1,22 +1,20 @@
+<div align="center">
+
 ### Hi there 👋
 
-<!--
-**tmasud/tmasud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://github.com/kawarimidoll/typograssy">
+  <img src="https://typograssy.deno.dev/api?text=Masu%20Profile%20&l0=f5f5f5&l1=8fbc8f&l2=556b2f&l3=008b8b&l4=2f4f4f" alt="Masu Profile" />
+</a>
 
-Here are some ideas to get you started:
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tmasud&hide=contribs&count_private=true&show_icons=true&theme=tokyonight&rank_icon=github" alt="tmasud's GitHub stats" />
+</a>
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tmasud&layout=compact&theme=tokyonight" alt="tmasud's top languages" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/rokumura7/github-chart">
+  <img src="https://github-chart.vercel.app/api?user=tmasud" alt="tmasud's contribution chart" />
+</a>
 
-[![typograssy](https://typograssy.deno.dev/api?text=Masu%20Profile%20&l0=f5f5f5&l1=8fbc8f&l2=556b2f&l3=008b8b&l4=2f4f4f)](https://github.com/kawarimidoll/typograssy)
-
-[![hogehoge's github stats](https://github-readme-stats.vercel.app/api?username=tmasud&hide=contribs&count_private=true&show_icons=true&theme=tokyonight&rank_icon=github)](https://github.com/tmasud/)
-
-[![github-chart](https://github-chart.vercel.app/api?user=tmasud)](https://github.com/rokumura7/github-chart)
+</div>
